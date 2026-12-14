@@ -1,0 +1,31 @@
+{
+  "data_kind": "synthetic randomized user-level demonstration",
+  "n_control": 5061,
+  "n_treatment": 4939,
+  "control_rate": 0.0948429164196799,
+  "treatment_rate": 0.11378821623810488,
+  "absolute_effect": 0.01894529981842498,
+  "relative_lift": 0.1997545049605184,
+  "normal_ci95": [
+    0.006962053930724832,
+    0.030928545706125125
+  ],
+  "bootstrap_ci95": [
+    0.007006474843715747,
+    0.03099150077497535
+  ],
+  "sample_ratio_mismatch_p": 0.2224648748956657,
+  "latency_difference_ms": 2.388851928825062,
+  "latency_ci95": [
+    0.9008511656034969,
+    3.9276196611182668
+  ],
+  "latency_guardrail_budget_ms": 10.0,
+  "decision": "rollout candidate",
+  "planning_baseline": 0.1,
+  "planning_mde": 0.015,
+  "approx_users_per_arm_80pct_power": 6693,
+  "repeated_fixed_horizon_simulations": 500,
+  "empirical_ci_coverage": 0.952,
+  "empirical_null_rejection_rate": 0.058
+}
